@@ -6,7 +6,7 @@ test('has title', async ({ page }) => {
   await expect(page).toHaveTitle(/BuggyBoard/);
 });
 
-test('displays login page', async ({ page }) => {
+test('login with the first user in users.json', async ({ page }) => {
   await page.goto('/login');
 
   await expect(page.getByRole('heading', { name: 'BuggyBoard' })).toBeVisible();

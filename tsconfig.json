@@ -16,5 +16,5 @@
     "tests/**/*.ts",
     "tests-vibed/**/*.ts",
     "playwright.config.ts"
-  ]
+, "tests-vibe/create-bug.spec.ts"  ]
 }
